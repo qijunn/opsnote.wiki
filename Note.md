@@ -12,3 +12,4 @@ Note for checking logs or monitoring system.
 | Rest-Contract-AT-Log | http://10.40.251.104:8080 | restlog-level2-* |
 | Rest-All-Log | http://10.40.251.104:8080 | restlog-level3-* |
 | Cloud-All-Log | http://10.40.251.104:8080 | mxcloud-log-* |
+| Akamai-All-Log | http://10.40.146.48:8088 | logstash-* |
